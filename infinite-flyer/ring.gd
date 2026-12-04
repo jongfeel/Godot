@@ -51,4 +51,4 @@ func _on_body_entered(body: Node3D) -> void:
 	tween.tween_property($Label3D, "position", Vector3(0, 10, 0), 1.0)
 	tween.tween_property($Label3D, "modulate:a", 0.0, 0.5)
 	
-	
+	$AudioStreamPlayer.play()

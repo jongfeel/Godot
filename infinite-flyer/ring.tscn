@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ri1m5dayb482" path="res://ring.gd" id="1_jpbn5"]
 [ext_resource type="Texture2D" uid="uid://cqyc6qhe06d2m" path="res://assets/textures/texture_09.png" id="2_c63bx"]
 [ext_resource type="FontFile" uid="uid://b67dchamdngj3" path="res://assets/Baloo2-Medium.ttf" id="3_rlsp6"]
+[ext_resource type="AudioStream" uid="uid://bbbrin2r28qvx" path="res://assets/audio/three_tone.wav" id="4_c63bx"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_mih3r"]
 height = 0.5
@@ -34,5 +35,8 @@ billboard = 1
 text = "100"
 font = ExtResource("3_rlsp6")
 font_size = 720
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1190169248]
+stream = ExtResource("4_c63bx")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

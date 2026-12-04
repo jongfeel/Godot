@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bju4ix7bfdhvx" path="res://assets/smoke/smoke_03.png" id="5_gwo5b"]
 [ext_resource type="Texture2D" uid="uid://cc03doacmvahi" path="res://assets/smoke/smoke_04.png" id="6_ye4pl"]
 [ext_resource type="Texture2D" uid="uid://bhmxh20snuyhg" path="res://assets/smoke/smoke_05.png" id="7_a6rsd"]
+[ext_resource type="AudioStream" uid="uid://bx4pnvamri5tl" path="res://assets/audio/impact.wav" id="8_afyqo"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_16mm7"]
 height = 3.5
@@ -58,3 +59,6 @@ visible = false
 pixel_size = 0.5
 billboard = 1
 sprite_frames = SubResource("SpriteFrames_dpar4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1075072732]
+stream = ExtResource("8_afyqo")

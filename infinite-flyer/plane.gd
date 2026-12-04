@@ -48,8 +48,11 @@ func die() -> void:
 	$cartoon_plane.hide()
 	$Explosion.show()
 	$Explosion.play("default")
+	$AudioStreamPlayer.play()
 	await $Explosion.animation_finished
 	$Explosion.hide()
+	if $AudioStreamPlayer.playing:
+		await $AudioStreamPlayer.finished
 	dead.emit()
 	get_tree().change_scene_to_file("res://title_screen.tscn")
 

@@ -2,6 +2,7 @@ extends Control
 
 func _ready() -> void:
 	$TextureButton.grab_focus()
+	$HighScore.text = "High Score: " + str(Global.high_score)
 
 # The default ui_accept action has no gamepad button, so handle it here.
 func _unhandled_input(event: InputEvent) -> void:

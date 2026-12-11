@@ -66,4 +66,20 @@ texture_hover = ExtResource("5_8vmu4")
 ignore_texture_size = true
 stretch_mode = 4
 
+[node name="HighScore" type="Label" parent="." unique_id=2082820816]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -72.5
+offset_top = -140.85999
+offset_right = 72.5
+offset_bottom = -89.859985
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_tpml5")
+theme_override_font_sizes/font_size = 32
+
 [connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

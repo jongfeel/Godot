@@ -44,6 +44,9 @@ func die() -> void:
 	if is_dead:
 		return
 	is_dead = true
+	if score > Global.high_score:
+		Global.high_score = score
+		Global.save_score()
 	set_physics_process(false)
 	$cartoon_plane.hide()
 	$Explosion.show()
